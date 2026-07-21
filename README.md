@@ -21,6 +21,14 @@ export PERPLEXITY_API_KEY=pplx-...
 
 ## Install
 
+### One-liner (any supported agent)
+
+```bash
+npx skills add philliping/pplx
+```
+
+Uses the [skills CLI](https://github.com/vercel-labs/skills) — detects your installed agents and installs all four skills. Add `-g` for user-level install, `-a <agent>` to target a specific agent.
+
 ### Claude Code
 
 ```bash
