@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pplx",
+  "version": "0.1.0",
+  "description": "Perplexity Agent API: web search, ask, reason, deep research",
+  "author": {
+    "name": "philliping"
+  },
+  "skills": [
+    "./"
+  ],
+  "homepage": "https://github.com/philliping/pplx",
+  "license": "MIT"
+}

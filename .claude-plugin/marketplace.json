@@ -1,0 +1,13 @@
+{
+  "name": "pplx",
+  "owner": {
+    "name": "philliping"
+  },
+  "plugins": [
+    {
+      "name": "pplx",
+      "source": "./",
+      "description": "Perplexity Agent API skills for Claude Code: quick search, cited Q&A, reasoning, and deep research"
+    }
+  ]
+}
